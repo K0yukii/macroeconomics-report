@@ -1,7 +1,10 @@
+"""Report calculations."""
+
 from collections import defaultdict
 
 
-def average_gdp(rows):
+def average_gdp(rows: list[dict[str, str]]) -> list[dict[str, float]]:
+    """Calculate average GDP per country."""
     totals = defaultdict(float)
     counts = defaultdict(int)
 

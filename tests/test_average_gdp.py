@@ -2,8 +2,8 @@ from pathlib import Path
 
 import pytest
 
-from macro_report.io import read_rows
-from macro_report.reports import average_gdp
+from src.data_io import read_rows
+from src.reports import average_gdp
 
 
 def test_average_gdp_basic():

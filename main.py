@@ -1,8 +1,12 @@
-import sys
-from pathlib import Path
+"""Repository entrypoint for running the CLI."""
 
-sys.path.insert(0, str(Path(__file__).parent / "src"))
+from src.cli import main as cli_main
 
-from macro_report.cli import main  # noqa: E402
 
-main()
+def main() -> None:
+    """Run the CLI from the repo root."""
+    cli_main()
+
+
+if __name__ == "__main__":
+    main()

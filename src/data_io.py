@@ -1,8 +1,11 @@
+"""CSV input utilities."""
+
 import csv
 from pathlib import Path
 
 
-def read_rows(paths):
+def read_rows(paths: list[str]) -> list[dict[str, str]]:
+    """Read rows from one or more CSV files."""
     rows = []
 
     for p in paths:
