@@ -7,6 +7,7 @@ from src.reports import average_gdp
 
 
 def test_average_gdp_basic():
+    """Checks average GDP for a simple case."""
     rows = [
         {"country": "A", "gdp": "10"},
         {"country": "A", "gdp": "20"},
@@ -22,6 +23,7 @@ def test_average_gdp_basic():
 
 
 def test_average_gdp_sort_desc():
+    """Checks sorting by GDP in descending order."""
     rows = [
         {"country": "A", "gdp": "1"},
         {"country": "B", "gdp": "100"},
@@ -34,6 +36,7 @@ def test_average_gdp_sort_desc():
 
 
 def test_average_gdp_skips_invalid_rows():
+    """Checks that invalid rows are skipped."""
     rows = [
         {"country": "A", "gdp": "10"},
         {"country": "A", "gdp": "bad"},
@@ -51,6 +54,7 @@ def test_average_gdp_skips_invalid_rows():
 
 
 def test_read_rows_multiple_files(tmp_path: Path):
+    """Checks reading and merging multiple CSV files."""
     f1 = tmp_path / "f1.csv"
     f2 = tmp_path / "f2.csv"
 
@@ -74,5 +78,6 @@ def test_read_rows_multiple_files(tmp_path: Path):
 
 
 def test_read_rows_missing_file():
+    """Checks error on missing CSV file."""
     with pytest.raises(FileNotFoundError):
         read_rows(["missing.csv"])
