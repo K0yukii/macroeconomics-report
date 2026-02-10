@@ -1,5 +1,3 @@
-"""CSV input utilities."""
-
 import csv
 from pathlib import Path
 

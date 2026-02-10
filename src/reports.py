@@ -1,5 +1,3 @@
-"""Report calculations."""
-
 from collections import defaultdict
 
 

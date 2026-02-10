@@ -1,10 +1,8 @@
-"""CLI for macroeconomic reports."""
-
-import argparse
+﻿import argparse
 
 from tabulate import tabulate
 
-from src.data_io import read_rows
+from src.io import read_rows
 from src.reports import REPORTS
 
 

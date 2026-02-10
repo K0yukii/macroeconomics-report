@@ -10,7 +10,7 @@
 python main.py --files data/economic1.csv data/economic2.csv --report average-gdp
 ```
 
-![Пример запуска](screenshots/run.png)
+![Пример запуска](docs/screenshots/run.png)
 
 ## Как добавить новый отчёт
 

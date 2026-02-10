@@ -1,8 +1,8 @@
-from pathlib import Path
+﻿from pathlib import Path
 
 import pytest
 
-from src.data_io import read_rows
+from src.io import read_rows
 from src.reports import average_gdp
 
 
